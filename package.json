@@ -1,7 +1,11 @@
 {
-  "id": 1,
-  "name": "Aman",
-  "course": "MERN",
-  "age": 21
+  "name": "student-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
 }
-
